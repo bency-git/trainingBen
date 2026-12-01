@@ -1,1 +1,1 @@
-# trainingBen
+# CodeQLDemo
